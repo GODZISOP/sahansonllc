@@ -78,7 +78,7 @@ export function WholesaleContactSection() {
         return;
       }
 
-      setSubmittedRef(data.referenceId ?? "SAH-VERIFIED");
+      setSubmittedRef(data.referenceId ?? "SHAH-VERIFIED");
       setFullName("");
       setCompanyName("");
       setEmail("");

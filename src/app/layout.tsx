@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   title: "Shah & Son LLC — Amazon Wholesale Services",
   description:
     "Authorized Amazon FBA wholesale distribution, direct brand sourcing, Buy Box optimization, and US logistics fulfillment by Shah & Son LLC.",
+  icons: {
+    icon: [{ url: "/icon.svg?v=2", type: "image/svg+xml" }],
+    shortcut: "/icon.svg?v=2",
+    apple: "/icon.svg?v=2",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

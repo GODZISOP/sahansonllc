@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
 import { Home, Menu, X, ArrowUpRight, ShieldCheck } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { BrandMark } from "@/components/layout/BrandLogo";
 import { MOTION_DURATION, MOTION_EASE } from "@/lib/animation";
 import { scrollToSection } from "@/lib/scroll";
 
@@ -42,32 +43,7 @@ export function Navbar() {
           className="group flex items-center gap-2.5 rounded-full py-1 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-obsidian text-white shadow-[0_6px_16px_-6px_rgba(14,17,23,0.45)] transition-transform duration-200 group-hover:scale-[1.04]">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M4.5 7.5L12 3.5L19.5 7.5V16.5L12 20.5L4.5 16.5V7.5Z"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M12 12L19.5 7.5M12 12V20.5M12 12L4.5 7.5"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeOpacity="0.45"
-              />
-              <path
-                d="M8.5 10.2L15.5 6.4"
-                stroke="#FF7A00"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-              />
-            </svg>
+            <BrandMark size={20} />
           </span>
           <div className="flex items-baseline gap-1.5">
             <span className="text-[17px] font-bold tracking-[-0.03em] text-foreground">

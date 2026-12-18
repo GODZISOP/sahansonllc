@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "@/components/layout/BrandLogo";
 
 const QUICK_LINKS = [
   { label: "Home", href: "/" },
@@ -40,32 +41,7 @@ export function Footer() {
               className="inline-flex items-center gap-2.5 text-[22px] font-bold uppercase tracking-[-0.03em] text-white"
             >
               <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/[0.06] text-white">
-                <svg
-                  width="17"
-                  height="17"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M4.5 7.5L12 3.5L19.5 7.5V16.5L12 20.5L4.5 16.5V7.5Z"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinejoin="round"
-                  />
-                  <path
-                    d="M12 12L19.5 7.5M12 12V20.5M12 12L4.5 7.5"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeOpacity="0.45"
-                  />
-                  <path
-                    d="M8.5 10.2L15.5 6.4"
-                    stroke="#FF7A00"
-                    strokeWidth="2.4"
-                    strokeLinecap="round"
-                  />
-                </svg>
+                <BrandMark size={17} />
               </span>
               <span>SHAH &amp; SON</span>
               <span className="h-2 w-2 rounded-full bg-accent" />

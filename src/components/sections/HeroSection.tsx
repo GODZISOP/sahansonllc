@@ -552,7 +552,7 @@ export function HeroSection() {
           >
             <div className="flex -space-x-1.5" aria-hidden="true">
               <span className="flex h-5 w-5 items-center justify-center rounded-full border border-white bg-obsidian text-[9px] font-bold text-white">
-                SA
+                SS
               </span>
               <span className="flex h-5 w-5 items-center justify-center rounded-full border border-white bg-accent text-[9px] font-bold text-white">
                 AM
