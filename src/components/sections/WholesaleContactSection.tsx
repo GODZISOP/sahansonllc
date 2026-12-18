@@ -12,6 +12,7 @@ import {
   Phone,
   ShieldCheck,
   Loader2,
+  User,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
 
@@ -143,11 +144,25 @@ export function WholesaleContactSection() {
               <div className="mt-7 space-y-4 border-t border-white/10 pt-6 text-[13.5px]">
                 <div className="flex items-start gap-3">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.07] text-accent">
+                    <User className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="text-[11px] font-mono uppercase tracking-wider text-white/50">
+                      Managing Partner · Shah &amp; Son LLC
+                    </p>
+                    <p className="font-semibold text-white">
+                      Bilal Qureshi
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.07] text-accent">
                     <Mail className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
                     <p className="text-[11px] font-mono uppercase tracking-wider text-white/50">
-                      Wholesale Desk · Bilal Qureshi
+                      Wholesale Desk
                     </p>
                     <a
                       href="mailto:info@shahandsonllc.com"
@@ -164,7 +179,7 @@ export function WholesaleContactSection() {
                   </span>
                   <div>
                     <p className="text-[11px] font-mono uppercase tracking-wider text-white/50">
-                      Direct Partner Line · Bilal Qureshi
+                      Direct Partner Line
                     </p>
                     <a
                       href="tel:+966595405624"
