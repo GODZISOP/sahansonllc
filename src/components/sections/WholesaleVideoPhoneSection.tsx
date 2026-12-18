@@ -642,8 +642,8 @@ export function WholesaleVideoPhoneSection() {
         {/* MOBILE & TABLET AUTO-CHANGING PHONE (<1024px)                    */}
         {/* ================================================================ */}
         <div className="relative mt-8 flex flex-col items-center px-4 pb-16 sm:px-6 lg:hidden">
-          <div className="relative w-full max-w-[295px]">
-            <div className="relative h-[425px] w-full overflow-hidden rounded-[40px] border-[8px] border-[#0E1117] bg-obsidian shadow-[0_24px_60px_-20px_rgba(14,17,23,0.5)]">
+          <div className="relative w-full max-w-[275px] sm:max-w-[295px]">
+            <div className="relative h-[400px] sm:h-[425px] w-full overflow-hidden rounded-[40px] border-[8px] border-[#0E1117] bg-obsidian shadow-[0_24px_60px_-20px_rgba(14,17,23,0.5)]">
               <PhoneScreenContent
                 slide={centerPhoneSlide}
                 direction={direction}

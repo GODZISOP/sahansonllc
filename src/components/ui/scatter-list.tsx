@@ -658,11 +658,6 @@ export function ScatterList({
         if (performance.now() - last > settings.current.duration * 1000 * 0.9)
           shuffle();
       };
-      let startY = 0;
-      const onTouchStart = (e: TouchEvent) => (startY = e.touches[0].clientY);
-      const onTouchEnd = (e: TouchEvent) => {
-        if (Math.abs(e.changedTouches[0].clientY - startY) > 40) shuffle();
-      };
       const onClick = (e: MouseEvent) => {
         if (!(e.target as HTMLElement).closest("[data-entry],[data-switch]"))
           shuffle();
@@ -714,8 +709,6 @@ export function ScatterList({
       });
       ro.observe(box);
       if (shuffleOnWheel) box.addEventListener("wheel", onWheel, { passive: false });
-      box.addEventListener("touchstart", onTouchStart, { passive: true });
-      box.addEventListener("touchend", onTouchEnd, { passive: true });
       box.addEventListener("click", onClick);
       return () => {
         api.current = null;
@@ -723,8 +716,6 @@ export function ScatterList({
         viewObserver.disconnect();
         ro.disconnect();
         if (shuffleOnWheel) box.removeEventListener("wheel", onWheel);
-        box.removeEventListener("touchstart", onTouchStart);
-        box.removeEventListener("touchend", onTouchEnd);
         box.removeEventListener("click", onClick);
       };
     },
@@ -738,7 +729,7 @@ export function ScatterList({
   return (
     <div
       ref={field}
-      className={`relative h-svh touch-pan-x overflow-hidden ${className}`}
+      className={`relative h-[760px] sm:h-[680px] lg:h-svh touch-pan-y overflow-hidden ${className}`}
     >
       <canvas
         ref={canvas}

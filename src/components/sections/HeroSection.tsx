@@ -714,8 +714,8 @@ export function HeroSection() {
                 width={1024}
                 height={1536}
                 priority
-                sizes="(max-width: 640px) 280px, (max-width: 1024px) 340px, 410px"
-                className="hand-elevation-shadow h-[340px] sm:h-[400px] lg:h-[43vh] lg:min-h-[330px] lg:max-h-[420px] w-auto select-none object-contain"
+                sizes="(max-width: 640px) 260px, (max-width: 1024px) 340px, 410px"
+                className="hand-elevation-shadow h-[290px] sm:h-[380px] lg:h-[43vh] lg:min-h-[330px] lg:max-h-[420px] w-auto select-none object-contain"
               />
             </div>
           </div>

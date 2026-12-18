@@ -66,11 +66,11 @@ export function WholesaleScatterServices() {
         shuffleOnWheel={false}
         className="w-full"
       >
-        <div className="pointer-events-none absolute left-[3vw] top-[3.5vh] z-10 flex items-center gap-2.5 text-[14px] leading-5 font-medium">
-          <span className="h-2 w-2 rounded-full bg-accent" />
+        <div className="pointer-events-none absolute left-[4vw] sm:left-[3vw] top-[3vh] sm:top-[3.5vh] z-10 flex max-w-[58vw] sm:max-w-none items-start sm:items-center gap-2 text-[12.5px] sm:text-[14px] leading-4.5 sm:leading-5 font-medium">
+          <span className="mt-1 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-accent" />
           <span>
             Wholesale Services.{" "}
-            <span className="text-white/55">
+            <span className="hidden sm:inline text-white/55">
               Click anywhere or toggle Scatter / List.
             </span>
           </span>

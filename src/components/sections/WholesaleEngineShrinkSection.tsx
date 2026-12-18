@@ -37,92 +37,147 @@ export function WholesaleEngineShrinkSection() {
     if (prefersReduced) return;
 
     const ctx = gsap.context(() => {
-      // Frame 1 -> Frame 2 -> Frame 3 scrubbed smoothly via native CSS sticky
-      const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: section,
-          start: "top top",
-          end: "bottom bottom",
-          scrub: 0.55,
-          invalidateOnRefresh: true,
-        },
+      const mm = gsap.matchMedia();
+
+      // Desktop (>= 1024px): Full sticky 3-frame shrink + circle swap + THE FAQS reveal
+      mm.add("(min-width: 1024px)", () => {
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: section,
+            start: "top top",
+            end: "bottom bottom",
+            scrub: 0.55,
+            invalidateOnRefresh: true,
+          },
+        });
+
+        // Beat 1 (0% -> 58%): Full-bleed dark-amber canvas shrinks into a crisp framed window on Porcelain
+        tl.fromTo(
+          frame,
+          {
+            scale: 1,
+            borderRadius: 0,
+            y: 0,
+          },
+          {
+            scale: 0.54,
+            borderRadius: 28,
+            y: -18,
+            duration: 0.58,
+            ease: "power2.inOut",
+          },
+          0
+        );
+
+        // Smoothly swap the 2 circles on scroll: top circle glides down, bottom circle glides up!
+        tl.fromTo(
+          topCircle,
+          { x: 0, y: 0 },
+          { x: -100, y: 210, duration: 0.65, ease: "power2.inOut" },
+          0
+        );
+        tl.fromTo(
+          bottomCircle,
+          { x: 0, y: 0 },
+          { x: 100, y: -210, duration: 0.65, ease: "power2.inOut" },
+          0
+        );
+
+        // Top telemetry bar fades in around the shrunk window (matching Frame 2)
+        tl.fromTo(
+          topBar,
+          { opacity: 0, y: -12 },
+          { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" },
+          0.22
+        );
+
+        // Beat 2 (58% -> 100%): Shrunk frame lifts & fades while monumental typography rises (Frame 3)
+        tl.to(
+          frame,
+          {
+            y: -210,
+            scale: 0.44,
+            opacity: 0,
+            duration: 0.42,
+            ease: "power2.in",
+          },
+          0.58
+        );
+
+        tl.to(
+          topBar,
+          {
+            opacity: 0,
+            y: -18,
+            duration: 0.22,
+          },
+          0.66
+        );
+
+        tl.fromTo(
+          nextTitle,
+          { y: 120, opacity: 0, scale: 0.96 },
+          {
+            y: 0,
+            opacity: 1,
+            scale: 1,
+            duration: 0.42,
+            ease: "power3.out",
+          },
+          0.54
+        );
       });
 
-      // Beat 1 (0% -> 58%): Full-bleed dark-amber canvas shrinks into a crisp framed window on Porcelain
-      tl.fromTo(
-        frame,
-        {
-          scale: 1,
-          borderRadius: 0,
-          y: 0,
-        },
-        {
-          scale: 0.54,
-          borderRadius: 28,
-          y: -18,
-          duration: 0.58,
-          ease: "power2.inOut",
-        },
-        0
-      );
+      // Mobile & Tablet (< 1024px): Keep frame visible & swap the 2 circles smoothly on scroll
+      mm.add("(max-width: 1023px)", () => {
+        gsap.fromTo(
+          frame,
+          { scale: 0.95, y: 24 },
+          {
+            scale: 1,
+            y: 0,
+            ease: "none",
+            scrollTrigger: {
+              trigger: section,
+              start: "top 88%",
+              end: "top 30%",
+              scrub: 0.5,
+            },
+          }
+        );
 
-      // Smoothly swap the 2 circles on scroll: top circle glides down, bottom circle glides up!
-      tl.fromTo(
-        topCircle,
-        { x: 0, y: 0 },
-        { x: -100, y: 210, duration: 0.65, ease: "power2.inOut" },
-        0
-      );
-      tl.fromTo(
-        bottomCircle,
-        { x: 0, y: 0 },
-        { x: 100, y: -210, duration: 0.65, ease: "power2.inOut" },
-        0
-      );
+        gsap.fromTo(
+          topCircle,
+          { x: 0, y: 0 },
+          {
+            x: -100,
+            y: 210,
+            ease: "none",
+            scrollTrigger: {
+              trigger: section,
+              start: "top 78%",
+              end: "bottom 25%",
+              scrub: 0.6,
+            },
+          }
+        );
 
-      // Top telemetry bar fades in around the shrunk window (matching Frame 2)
-      tl.fromTo(
-        topBar,
-        { opacity: 0, y: -12 },
-        { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" },
-        0.22
-      );
-
-      // Beat 2 (58% -> 100%): Shrunk frame lifts & fades while monumental typography rises (Frame 3)
-      tl.to(
-        frame,
-        {
-          y: -210,
-          scale: 0.44,
-          opacity: 0,
-          duration: 0.42,
-          ease: "power2.in",
-        },
-        0.58
-      );
-
-      tl.to(
-        topBar,
-        {
-          opacity: 0,
-          y: -18,
-          duration: 0.22,
-        },
-        0.66
-      );
-
-      tl.fromTo(
-        nextTitle,
-        { y: 120, opacity: 0, scale: 0.96 },
-        {
-          y: 0,
-          opacity: 1,
-          scale: 1,
-          duration: 0.42,
-          ease: "power3.out",
-        },
-        0.54
-      );
+        gsap.fromTo(
+          bottomCircle,
+          { x: 0, y: 0 },
+          {
+            x: 100,
+            y: -210,
+            ease: "none",
+            scrollTrigger: {
+              trigger: section,
+              start: "top 78%",
+              end: "bottom 25%",
+              scrub: 0.6,
+            },
+          }
+        );
+      });
     }, section);
 
     return () => ctx.revert();
@@ -136,7 +191,7 @@ export function WholesaleEngineShrinkSection() {
       className="relative z-45 w-full bg-[#F6F7F9] lg:h-[235vh]"
     >
       {/* Native CSS Sticky Stage (Zero scroll-hijack) */}
-      <div className="relative lg:sticky lg:top-0 flex min-h-[92svh] lg:h-[100svh] w-full items-center justify-center overflow-hidden bg-[#F6F7F9] px-4 py-16 lg:p-0">
+      <div className="relative lg:sticky lg:top-0 flex flex-col lg:flex-row min-h-[82svh] lg:h-[100svh] w-full items-center justify-center overflow-hidden bg-[#F6F7F9] px-4 py-14 sm:py-16 lg:p-0">
         {/* Top Editorial Telemetry Bar (appears as canvas shrinks — Frame 2) */}
         <div
           ref={topBarRef}
@@ -177,7 +232,7 @@ export function WholesaleEngineShrinkSection() {
         {/* Full-Bleed Dark + Signal Amber Liquid Metaball Stage (Shrinks on Scroll!) */}
         <div
           ref={frameRef}
-          className="relative z-20 flex h-[540px] w-full max-w-[1100px] lg:h-full lg:max-w-none items-center justify-center overflow-hidden rounded-[28px] lg:rounded-none bg-[#080A0E] shadow-[0_32px_90px_-24px_rgba(14,17,23,0.45)] will-change-transform"
+          className="relative z-20 flex h-[430px] sm:h-[520px] w-full max-w-[1100px] lg:h-full lg:max-w-none items-center justify-center overflow-hidden rounded-[26px] sm:rounded-[28px] lg:rounded-none bg-[#080A0E] shadow-[0_32px_90px_-24px_rgba(14,17,23,0.45)] will-change-transform"
         >
           {/* Ambient Signal Amber Fluid Wave Backdrop */}
           <div
@@ -267,6 +322,16 @@ export function WholesaleEngineShrinkSection() {
               </text>
             </g>
           </svg>
+        </div>
+
+        {/* Mobile & Tablet (<1024px) THE FAQS Handoff Strip */}
+        <div className="mt-10 flex w-full max-w-[680px] flex-col items-center text-center lg:hidden">
+          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-accent-strong">
+            Answers For Amazon Wholesale Partners
+          </p>
+          <p className="mt-2 select-none text-[clamp(2.8rem,12vw,4.5rem)] font-bold uppercase leading-[0.88] tracking-[-0.045em] text-obsidian">
+            THE <span className="text-accent">FAQS</span>
+          </p>
         </div>
       </div>
     </section>

@@ -79,32 +79,66 @@ export function WholesaleCatalogGrid() {
 
       // Each tilted card dynamically rotates & glides through its 3D angle as you scroll
       const cards = gsap.utils.toArray<HTMLElement>("[data-angled-card]", section);
-      cards.forEach((card, idx) => {
-        const cfg = CARD_ANGLES[idx % CARD_ANGLES.length];
-        gsap.fromTo(
-          card,
-          {
-            rotation: cfg.startRot,
-            x: cfg.xShift * 1.4,
-            y: 70,
-            scale: 0.92,
-            opacity: 0.45,
-          },
-          {
-            rotation: cfg.endRot,
-            x: cfg.xShift,
-            y: 0,
-            scale: 1,
-            opacity: 1,
-            ease: "none",
-            scrollTrigger: {
-              trigger: card,
-              start: "top 96%",
-              end: "top 26%",
-              scrub: 0.6,
+      const mm = gsap.matchMedia();
+
+      mm.add("(min-width: 640px)", () => {
+        cards.forEach((card, idx) => {
+          const cfg = CARD_ANGLES[idx % CARD_ANGLES.length];
+          gsap.fromTo(
+            card,
+            {
+              rotation: cfg.startRot,
+              x: cfg.xShift * 1.4,
+              y: 70,
+              scale: 0.92,
+              opacity: 0.45,
             },
-          }
-        );
+            {
+              rotation: cfg.endRot,
+              x: cfg.xShift,
+              y: 0,
+              scale: 1,
+              opacity: 1,
+              ease: "none",
+              scrollTrigger: {
+                trigger: card,
+                start: "top 96%",
+                end: "top 26%",
+                scrub: 0.6,
+              },
+            }
+          );
+        });
+      });
+
+      mm.add("(max-width: 639px)", () => {
+        cards.forEach((card, idx) => {
+          const cfg = CARD_ANGLES[idx % CARD_ANGLES.length];
+          gsap.fromTo(
+            card,
+            {
+              rotation: cfg.startRot * 0.45,
+              x: 0,
+              y: 44,
+              scale: 0.94,
+              opacity: 0.55,
+            },
+            {
+              rotation: cfg.endRot * 0.45,
+              x: 0,
+              y: 0,
+              scale: 1,
+              opacity: 1,
+              ease: "none",
+              scrollTrigger: {
+                trigger: card,
+                start: "top 96%",
+                end: "top 34%",
+                scrub: 0.55,
+              },
+            }
+          );
+        });
       });
 
       gsap.fromTo(
@@ -402,7 +436,7 @@ export function WholesaleCatalogGrid() {
             animate={{
               top: 0,
               left: 0,
-              width: "100vw",
+              width: "100%",
               height: "100dvh",
               borderRadius: 0,
             }}
@@ -415,7 +449,7 @@ export function WholesaleCatalogGrid() {
               opacity: 0,
             }}
             transition={{ duration: 0.52, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed z-[95] overflow-y-auto bg-background text-foreground shadow-2xl"
+            className="fixed z-[95] overflow-x-hidden overflow-y-auto bg-background text-foreground shadow-2xl"
           >
             <motion.div
               initial={{ opacity: 0, y: 18 }}
