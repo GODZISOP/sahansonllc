@@ -20,7 +20,7 @@ const WHOLESALE_FAQS: FaqItem[] = [
     category: "Compliance",
     question: "Do you provide authentic brand invoices & LOAs for Amazon ungating?",
     answer:
-      "Yes. Every wholesale allocation through SA Hanson LLC is sourced directly from authorized US brands or tier-1 distributors. We supply itemized commercial invoices matching your LLC details and Brand Letters of Authorization (LOA) where required for category ungating.",
+      "Yes. Every wholesale allocation through Shah & Son LLC is sourced directly from authorized US brands or tier-1 distributors. We supply itemized commercial invoices matching your LLC details and Brand Letters of Authorization (LOA) where required for category ungating.",
   },
   {
     id: "moq-budget",
@@ -46,7 +46,7 @@ const WHOLESALE_FAQS: FaqItem[] = [
   {
     id: "reseller-docs",
     category: "Onboarding",
-    question: "What documents do I need to get approved with SA Hanson LLC?",
+    question: "What documents do I need to get approved with Shah & Son LLC?",
     answer:
       "You will need an active US LLC (or registered business entity), a valid State Resale Certificate / Sales Tax ID, an active Amazon Professional Seller Central account, and a business domain email.",
   },

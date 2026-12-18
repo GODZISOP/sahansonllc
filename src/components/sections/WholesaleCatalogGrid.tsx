@@ -212,7 +212,7 @@ export function WholesaleCatalogGrid() {
     <section
       id="wholesale-products"
       ref={sectionRef}
-      aria-label="SA Hanson Amazon Wholesale Catalog"
+      aria-label="Shah & Son Amazon Wholesale Catalog"
       className="relative z-40 -mt-10 w-full overflow-hidden rounded-t-[30px] sm:rounded-t-[44px] border-t border-slate-900/[0.08] bg-[#E3E5EA] py-20 sm:py-24 lg:py-28 text-foreground shadow-[0_-28px_72px_-16px_rgba(0,0,0,0.45)]"
     >
       {/* Subtle Architectural Backdrop */}
@@ -233,7 +233,7 @@ export function WholesaleCatalogGrid() {
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div data-cat-heading className="will-change-transform">
             <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.22em] text-accent-strong">
-              SA Hanson LLC · Authorized US Catalog
+              Shah &amp; Son LLC · Authorized US Catalog
             </p>
             <h2 className="mt-2.5 text-[clamp(2.25rem,4.6vw,3.75rem)] font-semibold leading-[1.01] tracking-[-0.04em]">
               <span className="block text-obsidian">our wholesale</span>

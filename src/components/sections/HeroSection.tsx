@@ -710,7 +710,7 @@ export function HeroSection() {
             >
               <Image
                 src="/images/amazon-wholesale-hand.png"
-                alt="Hand holding the SA Hanson LLC Amazon Wholesale Service obsidian and amber partner card"
+                alt="Hand holding the Shah & Son LLC Amazon Wholesale Service obsidian and amber partner card"
                 width={1024}
                 height={1536}
                 priority

@@ -5,9 +5,9 @@ import { WholesaleFaqSection } from "@/components/sections/WholesaleFaqSection";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Contact & FAQs — SA Hanson LLC Amazon Wholesale",
+  title: "Contact & FAQs — Shah & Son LLC Amazon Wholesale",
   description:
-    "Open an authorized US Amazon wholesale account with SA Hanson LLC. Submit your reseller permit inquiry and read our FBA wholesale FAQs.",
+    "Open an authorized US Amazon wholesale account with Shah & Son LLC. Contact Bilal Qureshi at info@shahandsonllc.com or +966 59 540 5624.",
 };
 
 export default function ContactPage() {

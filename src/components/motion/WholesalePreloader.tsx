@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 
 const WHOLESALE_WORDS = [
-  "SA Hanson",
+  "Shah & Son",
   "Amazon",
   "Wholesale",
   "Brand Direct",
@@ -83,7 +83,7 @@ export function WholesalePreloader() {
             transition: { duration: 0.85, ease: CURTAIN_EASE, delay: 0.12 },
           }}
           aria-live="polite"
-          aria-label="Loading SA Hanson LLC Amazon Wholesale"
+          aria-label="Loading Shah & Son LLC Amazon Wholesale"
           className="fixed inset-0 z-[100] flex items-center justify-center bg-[#0E1117] text-white"
         >
           {/* Subtle Top Brand Micro-Label */}
@@ -94,7 +94,7 @@ export function WholesalePreloader() {
             transition={{ duration: 0.4 }}
             className="pointer-events-none absolute top-7 z-20 font-mono text-[10.5px] uppercase tracking-[0.26em] text-white/70"
           >
-            SA Hanson LLC · US Amazon Wholesale
+            Shah &amp; Son LLC · US Amazon Wholesale
           </motion.span>
 
           {/* Cycling Monumental Amazon Wholesale Word + Glowing Signal Amber Dot */}

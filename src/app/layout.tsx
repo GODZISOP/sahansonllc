@@ -17,9 +17,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SA Hanson LLC — Amazon Wholesale Services",
+  title: "Shah & Son LLC — Amazon Wholesale Services",
   description:
-    "Authorized Amazon FBA wholesale distribution, direct brand sourcing, Buy Box optimization, and US logistics fulfillment by SA Hanson LLC.",
+    "Authorized Amazon FBA wholesale distribution, direct brand sourcing, Buy Box optimization, and US logistics fulfillment by Shah & Son LLC.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

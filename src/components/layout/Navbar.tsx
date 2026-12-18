@@ -30,7 +30,7 @@ export function Navbar() {
       className="relative z-40 w-full px-4 sm:px-6 lg:px-10 pt-4 sm:pt-5"
     >
       <div className="mx-auto flex max-w-[1380px] items-center justify-between gap-4">
-        {/* Left: SA Hanson Brand Mark */}
+        {/* Left: Shah & Son LLC Brand Mark */}
         <Link
           href="/"
           onClick={(e) => {
@@ -69,9 +69,12 @@ export function Navbar() {
               />
             </svg>
           </span>
-          <div className="flex items-baseline gap-1">
+          <div className="flex items-baseline gap-1.5">
             <span className="text-[17px] font-bold tracking-[-0.03em] text-foreground">
-              SA Hanson
+              Shah &amp; Son
+            </span>
+            <span className="hidden sm:inline font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-secondary">
+              LLC
             </span>
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
           </div>

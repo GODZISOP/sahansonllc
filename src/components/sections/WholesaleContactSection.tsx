@@ -95,7 +95,7 @@ export function WholesaleContactSection() {
   return (
     <section
       id="contact"
-      aria-label="SA Hanson LLC Wholesale Contact"
+      aria-label="Shah & Son LLC Wholesale Contact"
       className="relative z-50 border-t border-slate-900/[0.08] bg-white py-20 sm:py-24"
     >
       <div className="mx-auto max-w-[1260px] px-4 sm:px-6 lg:px-10">
@@ -103,7 +103,7 @@ export function WholesaleContactSection() {
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-accent-strong">
-              SA Hanson LLC · Partner Desk
+              Shah &amp; Son LLC · Partner Desk
             </p>
             <h2 className="mt-2 text-[clamp(2rem,3.8vw,3.1rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-foreground">
               Start your wholesale account.
@@ -147,13 +147,13 @@ export function WholesaleContactSection() {
                   </span>
                   <div>
                     <p className="text-[11px] font-mono uppercase tracking-wider text-white/50">
-                      Wholesale Desk
+                      Wholesale Desk · Bilal Qureshi
                     </p>
                     <a
-                      href="mailto:wholesale@sahansonllc.com"
+                      href="mailto:info@shahandsonllc.com"
                       className="font-medium text-white hover:text-accent transition-colors"
                     >
-                      wholesale@sahansonllc.com
+                      info@shahandsonllc.com
                     </a>
                   </div>
                 </div>
@@ -164,13 +164,13 @@ export function WholesaleContactSection() {
                   </span>
                   <div>
                     <p className="text-[11px] font-mono uppercase tracking-wider text-white/50">
-                      Partner Line (Mon–Fri · EST)
+                      Direct Partner Line · Bilal Qureshi
                     </p>
                     <a
-                      href="tel:+18005550194"
+                      href="tel:+966595405624"
                       className="font-mono font-medium text-white hover:text-accent transition-colors"
                     >
-                      +1 (800) 555-0194
+                      +966 59 540 5624
                     </a>
                   </div>
                 </div>

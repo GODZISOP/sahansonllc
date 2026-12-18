@@ -186,7 +186,7 @@ export const WHOLESALE_PRODUCTS: WholesaleProduct[] = [
     id: "prime-bulk-case",
     title: "prime bulk case",
     badge: "custom pallet",
-    skuName: "SA Hanson Mixed High-Velocity Pallet",
+    skuName: "Shah & Son Mixed High-Velocity Pallet",
     asin: "MULTI-ASIN",
     category: "Turnkey Wholesale Allocation · US FBA",
     wholesaleCost: "From $3,500",

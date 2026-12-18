@@ -54,7 +54,7 @@ export function WholesaleScatterServices() {
   return (
     <section
       id="services"
-      aria-label="SA Hanson Amazon Wholesale Services"
+      aria-label="Shah & Son Amazon Wholesale Services"
       className="relative z-30 w-full overflow-hidden border-t border-white/[0.06] bg-[#090B10] bg-[radial-gradient(125%_75%_at_50%_118%,rgba(255,122,0,0.22)_0%,#141822_42%,transparent_76%),linear-gradient(180deg,#090B10_0%,#0D1017_100%)] text-white"
     >
       <ScatterList

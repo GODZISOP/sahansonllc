@@ -187,7 +187,7 @@ export function WholesaleEngineShrinkSection() {
     <section
       id="wholesale-engine"
       ref={sectionRef}
-      aria-label="SA Hanson Wholesale Supply Engine"
+      aria-label="Shah & Son Wholesale Supply Engine"
       className="relative z-45 w-full bg-[#F6F7F9] lg:h-[235vh]"
     >
       {/* Native CSS Sticky Stage (Zero scroll-hijack) */}
@@ -197,7 +197,7 @@ export function WholesaleEngineShrinkSection() {
           ref={topBarRef}
           className="pointer-events-none absolute inset-x-0 top-6 z-20 hidden lg:flex items-center justify-between px-8 font-mono text-[10.5px] font-medium uppercase tracking-[0.16em] text-obsidian/70 opacity-0"
         >
-          <span>SA HANSON LLC · ENGINE</span>
+          <span>SHAH &amp; SON LLC · ENGINE</span>
           <div className="flex items-center gap-12">
             <span>ACTIVE 500+ WHOLESALE SKUS</span>
             <span>US 50-STATE FBA PREP</span>
@@ -257,7 +257,7 @@ export function WholesaleEngineShrinkSection() {
           {/* 2 Clean Orbiting Signal Amber Circles (swap top <-> bottom on scroll!) */}
           <svg
             viewBox="0 0 520 520"
-            aria-label="SA Hanson LLC Amazon Wholesale Supply Engine diagram"
+            aria-label="Shah & Son LLC Amazon Wholesale Supply Engine diagram"
             className="relative z-10 h-[340px] w-[340px] sm:h-[430px] sm:w-[430px] overflow-visible drop-shadow-[0_24px_60px_rgba(255,122,0,0.42)]"
           >
             <defs>
@@ -313,12 +313,12 @@ export function WholesaleEngineShrinkSection() {
                 y="370"
                 textAnchor="middle"
                 fill="#090B10"
-                fontSize="17"
+                fontSize="15"
                 fontWeight="800"
                 letterSpacing="0.05em"
                 fontFamily="var(--font-plus-jakarta), sans-serif"
               >
-                SA HANSON
+                SHAH &amp; SON
               </text>
             </g>
           </svg>

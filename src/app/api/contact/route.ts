@@ -39,10 +39,10 @@ export async function POST(request: Request) {
       );
     }
 
-    const referenceId = `SAH-${Date.now().toString(36).toUpperCase()}`;
+    const referenceId = `SHAH-${Date.now().toString(36).toUpperCase()}`;
 
     // Log structured inquiry on server for auditability; SMTP transport can be wired via env vars
-    console.info("[SA Hanson Contact Inquiry]", {
+    console.info("[Shah & Son Contact Inquiry]", {
       referenceId,
       fullName,
       companyName,

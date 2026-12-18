@@ -18,10 +18,10 @@ export async function generateMetadata({
   const { id } = await params;
   const product = getWholesaleProduct(id);
   if (!product) {
-    return { title: "Product Not Found — SA Hanson LLC" };
+    return { title: "Product Not Found — Shah & Son LLC" };
   }
   return {
-    title: `${product.skuName} — SA Hanson LLC Amazon Wholesale`,
+    title: `${product.skuName} — Shah & Son LLC Amazon Wholesale`,
     description: product.description,
   };
 }

@@ -113,8 +113,9 @@ export function WholesaleStrip() {
             data-s5-heading
             className="max-w-md text-sm text-ink-secondary will-change-transform"
           >
-            Every workflow inside SA Hanson LLC is engineered around authorized
-            supply chains, protected brand equity, and measurable net ROI.
+            Every workflow inside Shah &amp; Son LLC is engineered around
+            authorized supply chains, protected brand equity, and measurable net
+            ROI.
           </p>
         </div>
 
